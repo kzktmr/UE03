@@ -1,0 +1,12 @@
+channels:
+  - conda-forge
+dependencies:
+  - r-base=4.5.3
+  - r-tidyverse
+  - r-readxl
+  - r-ggrepel
+  - r-sf
+  - r-tmap
+  - r-modelsummary
+  - r-codetools
+  - sqlite>=3.38  # ベース環境の古いsqlite（libsqlite3.soを同梱）との衝突回避
